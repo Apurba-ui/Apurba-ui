@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Apurba
 
-<!--
-**Apurba-ui/Apurba-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech student at Jadavpur University building toward quant and software engineering roles.
 
-Here are some ideas to get you started:
+## What I'm working on
+- AI/RAG systems and full-stack projects
+- DSA and competitive programming (C++)
+- Probability and quant interview prep
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+| Project | What it is | Stack |
+|---|---|---|
+| [InvestorIQ](https://github.com/Apurba-ui/InvestorIQ-AI-Financial-Intelligence-Platform-RAG) | RAG platform that extracts KPIs and answers questions over annual reports | Python, FastAPI, Azure OpenAI, Azure AI Search, PostgreSQL |
+| [Amazon Clone](https://github.com/Apurba-ui/Amazon-Clone-Project) | E-commerce app with auth, cart and orders | Full-stack web |
+
+## Tech
+`C++` `Python` `JavaScript` `FastAPI` `PostgreSQL` `Docker` `Kubernetes` `Git`
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/apurba-mallick-331349320/)
